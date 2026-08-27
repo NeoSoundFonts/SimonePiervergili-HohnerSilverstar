@@ -1,0 +1,115 @@
+// Sfz exported from a sf2 file with Polyphone
+// Name      : Hohner Silverstar.sf2
+// Author    : Simone Piervergili (SFZ conversion by Yingchun Soul)
+// Copyright : Libre (Creative Commons 0 1.0)
+// Date      : 2026/08/27
+// Comment   : 
+
+<group>
+amplfo_freq=5.00104
+fillfo_freq=5.00104
+pitchlfo_freq=5.00104
+loop_mode=loop_continuous
+ampeg_attack=0.001
+fil_type=lpf_2p
+cutoff=19913
+
+<region>
+sample=samples\HS Harmonica 060.wav
+volume=3
+lokey=0 hikey=60
+pitch_keycenter=60
+offset=0
+end=103169
+loop_start=79952
+loop_end=88437
+
+<region>
+sample=samples\HS Harmonica 064.wav
+volume=3
+lokey=61 hikey=64
+pitch_keycenter=64
+offset=0
+end=117670
+loop_start=103539
+loop_end=113136
+
+<region>
+sample=samples\HS Harmonica 067.wav
+volume=3
+lokey=65 hikey=67
+pitch_keycenter=67
+offset=0
+end=84543
+loop_start=71632
+loop_end=78440
+
+<region>
+sample=samples\HS Harmonica 072.wav
+volume=3
+lokey=68 hikey=72
+pitch_keycenter=72
+offset=0
+end=94740
+loop_start=71950
+loop_end=79625
+
+<region>
+sample=samples\HS Harmonica 076.wav
+volume=3
+lokey=73 hikey=76
+pitch_keycenter=76
+offset=0
+end=111852
+loop_start=93814
+loop_end=102813
+
+<region>
+sample=samples\HS Harmonica 079.wav
+volume=3
+lokey=77 hikey=79
+pitch_keycenter=79
+offset=0
+end=103369
+loop_start=82354
+loop_end=90751
+
+<region>
+sample=samples\HS Harmonica 084.wav
+volume=3
+lokey=80 hikey=84
+pitch_keycenter=84
+offset=0
+end=111711
+loop_start=88427
+loop_end=97504
+
+<region>
+sample=samples\HS Harmonica 088.wav
+volume=3
+lokey=85 hikey=88
+pitch_keycenter=88
+offset=0
+end=109124
+loop_start=91195
+loop_end=100199
+
+<region>
+sample=samples\HS Harmonica 091.wav
+volume=3
+lokey=89 hikey=91
+pitch_keycenter=91
+offset=0
+end=107979
+loop_start=81879
+loop_end=90592
+
+<region>
+sample=samples\HS Harmonica 096.wav
+volume=3
+lokey=92 hikey=108
+pitch_keycenter=96
+offset=0
+end=101071
+loop_start=83565
+loop_end=91888
